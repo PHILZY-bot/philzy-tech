@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>PHILZY TECH | Digital Agency</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="navbar">
+
+        <h2 class="logo">PHILZY TECH.</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <h1>Build Your Digital Future</h1>
+
+        <p>
+            We create modern websites
+            for businesses and brands.
+        </p>
+
+        <a href="#contact" class="btn">
+            Get Started
+        </a>
+
+        <br><br>
+
+        <button onclick="showWelcome()">
+            Welcome
+        </button>
+
+        <button onclick="changeTheme()">
+            Change Theme
+        </button>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <h2>About PHILZY TECH</h2>
+
+        <p>
+            We are a creative digital agency
+            passionate about building beautiful,
+            responsive and professional websites.
+        </p>
+
+        <p>
+            Our mission is to help businesses
+            establish a strong online presence.
+        </p>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+
+    <section class="services" id="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="card">
+
+                <h3>Web Design</h3>
+
+                <p>
+                    We design beautiful
+                    and modern websites.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Web Development</h3>
+
+                <p>
+                    We build functional
+                    business websites.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Brand Design</h3>
+
+                <p>
+                    We create unique
+                    digital brand identities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PORTFOLIO SECTION -->
+
+    <section class="portfolio" id="portfolio">
+
+        <h2>Our Projects</h2>
+
+        <div class="portfolio-container">
+
+            <div class="project">
+
+                <h3>Business Website</h3>
+
+                <p>A modern company website.</p>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>Online Store</h3>
+
+                <p>A simple shopping website.</p>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>Personal Portfolio</h3>
+
+                <p>A website for professionals.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Let's discuss your next project.</p>
+
+        <form>
+
+            <input
+                type="text"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                placeholder="Your Message"
+                required
+            ></textarea>
+
+            <button type="button" onclick="submitForm()">
+                Send Message
+            </button>
+
+        </form>
+
+        <button onclick="contactUs()">
+            Contact PHILZY TECH
+        </button>
+
+    </section>
+
+
+    <!-- FOOTER SECTION -->
+
+    <footer class="footer">
+
+        <h3>PHILZY TECH.</h3>
+
+        <p>
+            Building digital experiences
+            for the future.
+        </p>
+
+        <p class="copyright">
+            © <span id="year"></span>
+            PHILZY TECH. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT CONNECTION -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

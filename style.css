@@ -1,0 +1,346 @@
+
+/* =================================
+   1. GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d18;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   2. NAVIGATION BAR
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #101a2b;
+}
+
+.logo {
+    color: #00aaff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00aaff;
+}
+
+
+/* =================================
+   3. HERO SECTION
+================================= */
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: #080d18;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #00aaff;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00aaff;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0077cc;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   4. ABOUT SECTION
+================================= */
+
+.about {
+    background: #101a2b;
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.about h2 {
+    color: #00aaff;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #cccccc;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* =================================
+   5. SERVICES SECTION
+================================= */
+
+.services {
+    padding: 80px 8%;
+    text-align: center;
+    background: #080d18;
+}
+
+.services h2 {
+    color: #00aaff;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #14233a;
+    width: 260px;
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #1b3150;
+}
+
+.card h3 {
+    color: #00aaff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   6. PORTFOLIO SECTION
+================================= */
+
+.portfolio {
+    padding: 80px 8%;
+    text-align: center;
+    background: #101a2b;
+}
+
+.portfolio h2 {
+    color: #00aaff;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.portfolio-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background: #14233a;
+    padding: 35px 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+}
+
+.project h3 {
+    color: #00aaff;
+    margin-bottom: 15px;
+}
+
+.project p {
+    color: #cccccc;
+}
+
+
+/* =================================
+   7. CONTACT SECTION
+================================= */
+
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+    background: #080d18;
+}
+
+.contact h2 {
+    color: #00aaff;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.contact form {
+    max-width: 450px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 15px;
+    border: 1px solid #29415f;
+    border-radius: 8px;
+    background: #14233a;
+    color: white;
+    font-size: 16px;
+    width: 100%;
+}
+
+.contact textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    outline: 2px solid #00aaff;
+}
+
+.contact button {
+    padding: 15px;
+    background: #00aaff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+    background: #0077cc;
+}
+
+
+/* =================================
+   8. FOOTER SECTION
+================================= */
+
+.footer {
+    background: #101a2b;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer h3 {
+    color: #00aaff;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #cccccc;
+    margin-bottom: 12px;
+}
+
+.copyright {
+    font-size: 13px;
+}
+
+
+/* =================================
+   9. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 90px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .about,
+    .services,
+    .portfolio {
+        padding: 60px 20px;
+    }
+
+}
